@@ -92,6 +92,7 @@ import { horizontalScroll, horizontalScrollPreview } from './frontend/Horizontal
 import { flipScroll, flipScrollPreview } from './frontend/FlipScroll';
 import { sineWave, sineWavePreview } from './frontend/SineWave';
 import { sidebar, sidebarPreview } from './frontend/Sidebar';
+import { wordCloud, wordCloudPreview } from './frontend/WordCloud';
 
 export type SideBarSectionInDocument = {
   group: string;
@@ -553,6 +554,13 @@ const sideBarOptions: Array<{
         content: tradingCard,
         preview: tradingCardPreview,
         isNew: false
+      },
+      {
+        name: 'Word Cloud',
+        href: '/docs/wordCloud',
+        content: wordCloud,
+        preview: wordCloudPreview,
+        isNew: true
       }
       // {
       //   name: 'Story Avatar',

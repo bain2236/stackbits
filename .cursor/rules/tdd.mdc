@@ -27,6 +27,7 @@ alwaysApply: true
   - **List Assumptions**: Enumerate any assumptions you are making about the requirements or the code. (e.g., "Assuming the \`UserService\` is the correct place for this logic.")
   - **Ask Questions**: Before coding, ask clarifying questions to resolve ambiguity. (e.g., "How should this function handle null inputs?")
   - **Consider Design Patterns**: Propose a design pattern if it fits the problem, especially if it aligns with patterns already used in the project. Justify your choice.
+  - **UI Planning**: Plan out how to integrate into the existing code base so the component/page/etc can be rendered with the main application
   
   ---
   
@@ -49,6 +50,7 @@ alwaysApply: true
   - **Use Types**: Use type hints / types when possible.
   - **No Premature Optimization**: Avoid premature optimization.
   - **Meaningful Errors**: Provide meaningful error messages for invalid inputs.
+  - **UI Implementation**: Ensure UI elements are hooked into the main stack to be rendered for validation
   
   ---
   
